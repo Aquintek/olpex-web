@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="border-t border-stroke">
       <div className="container-page grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:py-24">
         <div>
-          <Logo className="h-20" />
+          <Logo className="h-20 lg:h-28" />
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-mute">
             Servicios eléctricos, mecánicos, neumáticos y de automatización industrial en Guatemala.
           </p>
@@ -21,7 +21,9 @@ export function Footer() {
         <FooterColumn title="Servicios">
           {SERVICES.map((s) => (
             <li key={s.id}>
-              <a href={`#${s.id}`}>{s.title.replace("Servicios ", "")}</a>
+              <a href={`#${s.id}`} className="first-letter:uppercase">
+                {s.title.replace("Servicios ", "")}
+              </a>
             </li>
           ))}
         </FooterColumn>
@@ -51,8 +53,8 @@ export function Footer() {
 function FooterColumn({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div>
-      <p className="eyebrow text-ink">{title}</p>
-      <ul className="mt-4 space-y-1 text-sm text-mute [&_a]:inline-block [&_a]:py-1.5 [&_a]:transition-colors [&_a]:duration-150 [&_a:hover]:text-chalk">
+      <p className="eyebrow text-ink lg:text-sm">{title}</p>
+      <ul className="mt-4 space-y-1 text-sm text-mute lg:text-base [&_a]:inline-block [&_a]:py-1.5 [&_a]:transition-colors [&_a]:duration-150 [&_a:hover]:text-chalk">
         {children}
       </ul>
     </div>

@@ -23,11 +23,11 @@ export const EMAILS = [
 ];
 
 export const PHONES = [
-  { display: "(502) 5412-3688", tel: "+50254123688" },
-  { display: "(502) 3567-2990", tel: "+50235672990" },
-  { display: "(502) 3741-9090", tel: "+50237419090" },
-  { display: "(502) 5227-6751", tel: "+50252276751" },
-  { display: "+1 (573) 836-3439", tel: "+15738363439" },
+  { country: "Guatemala", display: "(502) 5412-3688", tel: "+50254123688" },
+  { country: "Guatemala", display: "(502) 3567-2990", tel: "+50235672990" },
+  { country: "Guatemala", display: "(502) 3741-9090", tel: "+50237419090" },
+  { country: "Guatemala", display: "(502) 5227-6751", tel: "+50252276751" },
+  { country: "Estados Unidos", display: "+1 (573) 836-3439", tel: "+15738363439" },
 ];
 
 export const PILLARS = [

@@ -22,7 +22,7 @@ export function Contact() {
         </div>
 
         <div
-          className="rounded-md bg-chalk p-6 text-navy shadow-[0_1px_2px_rgb(0_0_0/0.3),0_24px_56px_-28px_rgb(0_0_0/0.7)] sm:p-8 lg:sticky lg:top-24"
+          className="rounded-md bg-chalk p-6 text-navy shadow-[0_1px_2px_rgb(0_0_0/0.3),0_24px_56px_-28px_rgb(0_0_0/0.7)] sm:p-8 lg:sticky lg:top-32"
           data-reveal
           style={{ "--d": "120ms" } as CSSProperties}
         >
@@ -51,19 +51,26 @@ export function Contact() {
       <div className="mt-16 grid gap-8 border-t border-stroke pt-10 sm:grid-cols-2" data-reveal>
         <div>
           <p className="eyebrow">Teléfonos</p>
-          {/* Links are 44px tall so a thumb lands on the right number. */}
-          <ul className="mt-2 flex flex-wrap gap-x-6">
-            {PHONES.map((p) => (
-              <li key={p.tel}>
-                <a
-                  href={`tel:${p.tel}`}
-                  className="inline-flex min-h-11 items-center text-base tabular-nums text-ink transition-colors duration-150 hover:text-brand-2"
-                >
-                  {p.display}
-                </a>
-              </li>
+          {/* One column per country. Links are 44px tall so a thumb lands on the right number. */}
+          <div className="mt-4 grid grid-cols-2 gap-x-6">
+            {["Guatemala", "Estados Unidos"].map((country) => (
+              <div key={country}>
+                <p className="text-sm text-mute">{country}</p>
+                <ul className="mt-1">
+                  {PHONES.filter((p) => p.country === country).map((p) => (
+                    <li key={p.tel}>
+                      <a
+                        href={`tel:${p.tel}`}
+                        className="inline-flex min-h-11 items-center text-base tabular-nums text-ink transition-colors duration-150 hover:text-brand-2"
+                      >
+                        {p.display}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
-          </ul>
+          </div>
         </div>
         <div>
           <p className="eyebrow">Correos</p>

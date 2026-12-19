@@ -20,17 +20,17 @@ export function Nav() {
 
   return (
     <header data-scrolled={scrolled} className="material scroll-edge sticky top-0 z-40">
-      <nav className="container-page flex h-[72px] items-center justify-between" aria-label="Principal">
+      <nav className="container-page flex h-[72px] items-center lg:h-28 justify-between" aria-label="Principal">
         <a href="#inicio" aria-label="OLPEX Engineering Solutions, ir al inicio">
-          <Logo className="h-14" priority />
+          <Logo className="h-14 lg:h-24" priority />
         </a>
 
-        <ul className="hidden items-center gap-8 md:flex">
+        <ul className="hidden items-center gap-8 md:flex lg:gap-10">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
               <a
                 href={link.href}
-                className="font-mono text-[13px] uppercase tracking-[0.06em] text-soft transition-colors duration-150 hover:text-chalk"
+                className="font-mono text-[13px] lg:text-base uppercase tracking-[0.06em] text-soft transition-colors duration-150 hover:text-chalk"
               >
                 {link.label}
               </a>
@@ -39,7 +39,7 @@ export function Nav() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <a href="#contacto" className="btn btn-light hidden h-9 sm:inline-flex">
+          <a href="#contacto" className="btn btn-light hidden h-9 sm:inline-flex lg:h-12 lg:px-6 lg:text-base">
             Solicitar cotización
           </a>
           <Sheet open={open} onOpenChange={setOpen}>
