@@ -3,7 +3,7 @@
 Every skill in `.claude/skills/` that came from a third party: where it came from,
 what license it carries, and every byte this repo changed.
 
-## Emil Kowalski — animation & design engineering (8 skills)
+## Emil Kowalski — animation & design engineering (9 skills)
 
 - **Upstream:** https://github.com/emilkowalski/skills
 - **Pinned commit:** `e879241fab3cdb22e8d95587cdbf40b57a88d7da` (branch `main`, 2026-08-18)
@@ -20,6 +20,7 @@ what license it carries, and every byte this repo changed.
 | `animation-vocabulary` | `skills/animation-vocabulary/` | None. |
 | `apple-design` | `skills/apple-design/` | None. |
 | `prototype` | `skills/prototype/` | None. `disable-model-invocation: true` preserved. |
+| `ask-emil` | `skills/ask-emil/` (commit `64eb3de`) | None. Router, `disable-model-invocation: true` preserved. |
 
 **Not bundled, on purpose:** `animate-expo` (React Native, out of scope), `ask-sonner`
 (toast library not used here), `pick-ui-library` (would contradict this repo's committed
