@@ -5,7 +5,7 @@ import { CircleAlert, CircleCheck, LoaderCircle } from "lucide-react";
 import { BASE_PATH } from "@/lib/asset";
 import { SERVICES, WHATSAPP_URL } from "@/lib/content";
 
-// Served by contacto.php on the PHP host (olpex.net). On a static-only host the
+// Served by contacto.php on the PHP host (olpex.com.gt). On a static-only host the
 // request fails and the error message points to email and WhatsApp instead.
 const FORM_ACTION = `${BASE_PATH}/contacto.php`;
 

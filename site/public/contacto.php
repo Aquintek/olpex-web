@@ -1,11 +1,11 @@
 <?php
 /**
- * Receptor del formulario de contacto de olpex.net (para hosting con PHP, p. ej. HostGator).
+ * Receptor del formulario de contacto de olpex.com.gt (para hosting con PHP, p. ej. HostGator).
  * Cambie aquí a quién llegan los mensajes.
  */
 const CORREO_DESTINO = 'asesortecnico1@olpex.net';
 const COPIA_A        = '';                  // p. ej. 'compras@olpex.net' (vacío = sin copia)
-const CORREO_ORIGEN  = 'no-reply@olpex.net'; // debe ser una cuenta del mismo dominio del hosting
+const CORREO_ORIGEN  = 'info@olpex.com.gt'; // debe ser una cuenta del mismo dominio del hosting
 
 header('X-Content-Type-Options: nosniff');
 
@@ -51,7 +51,7 @@ if ($nombre === '' || $mensaje === '' || !filter_var($correo, FILTER_VALIDATE_EM
 
 $asunto = 'Nuevo contacto desde la web' . ($area !== '' ? " - $area" : '') . ": $nombre";
 
-$cuerpo  = "Nuevo mensaje desde el formulario de olpex.net\n\n";
+$cuerpo  = "Nuevo mensaje desde el formulario de olpex.com.gt\n\n";
 $cuerpo .= "Nombre:   $nombre\n";
 $cuerpo .= "Empresa:  " . ($empresa  !== '' ? $empresa  : '-') . "\n";
 $cuerpo .= "Correo:   $correo\n";

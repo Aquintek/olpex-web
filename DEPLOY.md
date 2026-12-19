@@ -49,7 +49,7 @@ Por FTP es lo mismo: copiar el contenido de `site/out/` dentro de `public_html/`
            paths: [node_modules/**/*]
    ```
 3. En *Rewrites and redirects*, agregar `</^[^.]+$|\.(?!(css|js|png|jpg|jpeg|webp|svg|ico|woff2|txt|xml|json)$)([^.]+$)/>` → `/404.html` con código `404`.
-4. **Domain management** → conectar `olpex.net` (Amplify emite el certificado SSL).
+4. **Domain management** → conectar `olpex.com.gt` (Amplify emite el certificado SSL).
 
 ### Opción B: S3 + CloudFront
 
@@ -61,10 +61,10 @@ aws s3 sync site/out s3://NOMBRE-DEL-BUCKET --delete
 - *Error pages*: 403 y 404 → `/404.html` con respuesta 404.
 - Para que `/carpeta/` sirva `carpeta/index.html`, agregar una CloudFront Function en *viewer request*
   que añada `index.html` a las URL que terminan en `/`.
-- Certificado en ACM (región `us-east-1`) para `olpex.net`.
+- Certificado en ACM (región `us-east-1`) para `olpex.com.gt`.
 - Después de cada `sync`: `aws cloudfront create-invalidation --distribution-id ID --paths "/*"`.
 
 ## Dominio
 
-`SITE_URL` en `site/src/app/layout.tsx` está como `https://olpex.net` (canónica, Open Graph, datos
+`SITE_URL` en `site/src/app/layout.tsx` está como `https://olpex.com.gt` (canónica, Open Graph, datos
 estructurados). Si el sitio vive en otro dominio, cambiarlo ahí antes del build.

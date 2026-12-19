@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_URL = "https://olpex.net";
+const SITE_URL = "https://olpex.com.gt";
 const DESCRIPTION =
   "OLPEX Engineering Solutions: servicios eléctricos, mecánicos, neumáticos y de automatización industrial en Guatemala. Mantenimiento, termografía, PLC y SCADA, fabricación de transportadores y suministro de equipos.";
 
