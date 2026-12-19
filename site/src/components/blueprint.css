@@ -2,7 +2,8 @@
  * Hero drawing sheet. A faint two-scale grid (24px minor, 120px major) sits
  * behind the gear and fades out toward the copy, so the headline stays clean.
  */
-.blueprint-grid {
+.blueprint-grid,
+.blueprint-flow::before {
   position: absolute;
   inset: 0;
   pointer-events: none;
@@ -17,8 +18,35 @@
     24px 24px,
     24px 24px;
   background-position: center;
+}
+
+.blueprint-grid {
   -webkit-mask-image: radial-gradient(ellipse 55% 75% at 50% 78%, #000 25%, transparent 100%);
   mask-image: radial-gradient(ellipse 55% 75% at 50% 78%, #000 25%, transparent 100%);
+}
+
+/*
+ * The same sheet closing the page: it fades in down the contact section and runs
+ * on into the footer. One is anchored to its bottom edge and the other to its top,
+ * so the lines meet at the seam.
+ */
+.blueprint-flow {
+  position: relative;
+  isolation: isolate;
+}
+.blueprint-flow::before {
+  content: "";
+  z-index: -1;
+}
+.blueprint-flow--in::before {
+  background-position: center bottom;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 30%, #000 80%);
+  mask-image: linear-gradient(to bottom, transparent 30%, #000 80%);
+}
+.blueprint-flow--out::before {
+  background-position: center top;
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent);
+  mask-image: linear-gradient(to bottom, #000 60%, transparent);
 }
 
 @media (min-width: 768px) {

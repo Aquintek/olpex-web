@@ -1,9 +1,10 @@
 import { EMAILS, NAV_LINKS, PHONES, SERVICES } from "@/lib/content";
+import "./blueprint.css";
 import { Logo } from "./Logo";
 
 export function Footer() {
   return (
-    <footer className="border-t border-stroke">
+    <footer className="blueprint-flow blueprint-flow--out">
       <div className="container-page grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:py-24">
         <div>
           <Logo className="h-20 lg:h-28" />
