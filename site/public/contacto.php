@@ -4,7 +4,7 @@
  * Cambie aquí a quién llegan los mensajes.
  */
 const CORREO_DESTINO = 'asesortecnico1@olpex.net';
-const COPIA_A        = '';                  // p. ej. 'compras@olpex.net' (vacío = sin copia)
+const COPIA_A        = 'asesortecnico2@olpex.net, compras@olpex.net'; // copias (Cc), separadas por coma; vacío = sin copia
 const CORREO_ORIGEN  = 'asesortecnico1@olpex.net'; // debe ser una cuenta del mismo dominio del hosting
 
 header('X-Content-Type-Options: nosniff');
